@@ -1,0 +1,308 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff7f8;
+  color: #333;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.header {
+  width: 100%;
+  background-color: #f8b6c8;
+  padding: 15px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 8px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+#btnTema {
+  padding: 8px 15px;
+  border: none;
+  background-color: white;
+  color: #d46a8c;
+  border-radius: 5px;
+  cursor: pointer;
+  min-width: 110px;
+  white-space: nowrap;
+}
+
+.banner {
+  padding-top: 70px;
+  position: relative;
+  height: 655px;
+  overflow: hidden;
+}
+
+.carrusel {
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+  opacity: 0.70;
+}
+
+.slide.activo {
+  display: block;
+}
+
+.banner-texto {
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%);
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 35px;
+  border-radius: 10px;
+  max-width: 420px;
+}
+
+.banner-texto h1 {
+  color: #d46a8c;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.banner-texto p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #d46a8c;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #bf5275;
+}
+
+.seccion {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.seccion h2 {
+  font-size: 32px;
+  color: #d46a8c;
+  margin-bottom: 30px;
+}
+
+.contenedor-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  width: 280px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.25);
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3 {
+  color: #d46a8c;
+  margin: 15px 0 10px;
+}
+
+.card p {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.card span {
+  font-weight: bold;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+textarea {
+  height: 100px;
+}
+
+.opciones label,
+.checkbox {
+  font-weight: normal;
+}
+
+.opciones input,
+.checkbox input {
+  width: auto;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-contenido {
+  background-color: white;
+  width: 350px;
+  margin: 15% auto;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.modal-contenido h2 {
+  color: #d46a8c;
+  margin-bottom: 10px;
+}
+
+.footer {
+  background-color: #f8b6c8;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+/* modo oscuro */
+body.oscuro {
+  background-color: #222;
+  color: white;
+}
+
+body.oscuro .header {
+  background-color: #5c2d3a;
+}
+
+body.oscuro .seccion {
+  background-color: #222;
+}
+
+body.oscuro .card {
+  background-color: #333;
+  color: white;
+}
+
+body.oscuro .footer {
+  background-color: #5c2d3a;
+}
+
+/* Para celular */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar {
+    text-align: center;
+  }
+
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .banner-texto h1 {
+    font-size: 30px;
+  }
+
+  .comprar {
+  margin-top: 15px;
+}
+} 

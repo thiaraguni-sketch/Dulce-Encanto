@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Dulce Encanto | Pastelería</title>
+
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Dulce Encanto</div>
+
+    <nav class="navbar">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#desarrolladores">Desarrolladora</a>
+    </nav>
+
+    <button id="btnTema">🌙</button>
+  </header>
+
+<section id="inicio" class="banner">
+  <div class="carrusel">
+    <img src="img/banner1.png" class="slide activo" alt="Banner 1">
+    <img src="img/banner2.png" class="slide" alt="Banner 2">
+    <img src="img/banner3.png" class="slide" alt="Banner 3">
+  </div>
+  <div class="banner-texto">
+    <h1>Endulzamos tus momentos especiales</h1>
+    <p>Tortas, cupcakes y postres hechos con amor para cada ocasión.</p>
+    <a href="#productos" class="btn">Ver productos</a>
+  </div>
+</section>
+
+  <section id="productos" class="seccion">
+    <h2>Nuestros Productos</h2>
+
+    <div class="contenedor-cards">
+      <div class="card">
+        <img src="img/torta.png" alt="Torta decorada">
+        <h3>Tortas Personalizadas</h3>
+        <p>Tortas para cumpleaños, bodas y eventos especiales.</p>
+        <span>Desde Gs. 120.000</span>
+        <a href="https://wa.me/595985402434?text=Hola,%20quiero%20comprar%20una%20torta%20personalizada" class="btn comprar" target="_blank">Comprar</a>
+      </div>
+
+      <div class="card">
+        <img src="img/cupcakes.png" alt="Cupcakes">
+        <h3>Cupcakes</h3>
+        <p>Deliciosos cupcakes decorados con diferentes sabores.</p>
+        <span>Desde Gs. 8.000</span>
+        <a href="https://wa.me/595985402434?text=Hola,%20quiero%20comprar%20cupcakes" class="btn comprar" target="_blank">Comprar</a>
+      </div>
+
+      <div class="card">
+        <img src="img/postres.png" alt="Postres dulces">
+        <h3>Postres Variados</h3>
+        <p>Postres frescos y dulces ideales para compartir.</p>
+        <span>Desde Gs. 15.000</span>
+        <a href="https://wa.me/595985402434?text=Hola,%20quiero%20comprar%20postres%20variados" class="btn comprar" target="_blank">Comprar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="seccion">
+    <h2>Galería</h2>
+
+    <div class="galeria">
+      <img src="img/galeria1.png" alt="">
+      <img src="img/galeria4.png" alt="">
+      <img src="img/galeria2.png" alt="">
+      <img src="img/galeria3.png" alt="">
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion">
+    <h2>Formulario de Contacto</h2>
+
+    <form id="formulario">
+      <input type="text" name="nombre" placeholder="Nombre completo" required>
+      <input type="email" name="correo" placeholder="Correo electrónico" required>
+
+      <select name="tipo" required>
+      <option value="">Seleccione una opción</option>
+      <option>Consulta</option>
+      <option>Queja</option>
+      <option>Sugerencia</option>
+  </select>
+
+<textarea name="mensaje" placeholder="Escriba su mensaje" required></textarea>
+
+      <div class="opciones">
+        <p>¿Desea recibir respuesta?</p>
+        <label><input type="radio" name="respuesta" required> Sí</label>
+        <label><input type="radio" name="respuesta"> No</label>
+      </div>
+
+      <label class="checkbox">
+        <input type="checkbox" required>
+        Acepto los términos y condiciones
+      </label>
+
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <section id="desarrolladores" class="seccion">
+    <h2>Biografía de la Desarrolladora</h2>
+
+    <div class="contenedor-cards">
+      <div class="card">
+        <img src="img/desarrolladora.png" alt="Desarrolladora">
+        <h3>Thiara González</h3>
+        <p>
+          Estudiante encargada del desarrollo completo de la página web Dulce Encanto,
+          aplicando conocimientos de HTML, CSS y JavaScript.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div id="modal" class="modal">
+    <div class="modal-contenido">
+      <h2>¡Mensaje enviado!</h2>
+      <p>Gracias por contactarte con Dulce Encanto.</p>
+      <button id="cerrarModal" class="btn">Cerrar</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Redes sociales: Facebook | Instagram | WhatsApp</p>
+    <p>Dirección: Atyrá, Paraguay</p>
+    <p>Correo: dulceencanto@gmail.com</p>
+    <p>Teléfono: +595 985 402 434</p>
+    <p>Derechos reservados - Dulce Encanto 2026</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
